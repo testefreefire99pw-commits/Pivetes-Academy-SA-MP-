@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Launcher Pivetes Academy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .top-section {
+            background-color: #000000;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 25px 20px;
+            color: #FFFFFF;
+        }
+
+        .top-section h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .top-section h1 .pivetes {
+            color: #39FF14; /* Verde neon — SEM BRILHO */
+        }
+
+        .top-section h1 .academy {
+            color: #FFFFFF;
+        }
+
+        .top-section p.desc {
+            font-size: 17px;
+            opacity: 0.92;
+            text-align: center;
+            max-width: 420px;
+            line-height: 1.5;
+            color: #CCCCCC;
+            margin-top: 15px;
+        }
+
+        .bottom-section {
+            background-color: #FFFFFF;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 25px 25px 45px;
+            position: relative;
+        }
+
+        /* ✅ BOTÃO — SEM VERDE, SEM BRILHO */
+        .download-btn {
+            background-color: #000000;
+            color: #FFFFFF; /* Texto branco */
+            border: none;
+            padding: 18px 55px;
+            font-size: 19px;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            margin-bottom: 30px;
+        }
+
+        .download-btn:hover {
+            background-color: #222222;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+        }
+
+        .download-message {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-100px);
+            background-color: #000000;
+            color: #FFFFFF;
+            padding: 14px 28px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            opacity: 0;
+            transition: all 0.4s ease;
+            z-index: 999;
+            text-align: center;
+        }
+
+        .download-message.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        .info-box {
+            margin-top: 0;
+            background-color: #F8F8F8;
+            border-radius: 10px;
+            padding: 22px 26px;
+            max-width: 420px;
+            width: 100%;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .info-box h3 {
+            color: #000000;
+            font-size: 16px;
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+
+        .info-box p {
+            color: #444444;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 8px;
+        }
+
+        .info-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            color: #000000;
+            font-weight: 600;
+        }
+
+        .version {
+            margin-top: 20px;
+            color: #888888;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="download-message" id="downloadMsg">✅ Download iniciado com sucesso!</div>
+
+    <div class="top-section">
+        <h1><span class="pivetes">Pivetes</span> <span class="academy">Academy</span></h1>
+        <p class="desc">Acesso direto ao servidor, desempenho e estabilidade para sua jornada.</p>
+    </div>
+
+    <div class="bottom-section">
+        <a href=" sha256:775de813f109449cfb33a84b64658fd9f8a9394357c0f2252bac500c75a01e9a " download="Launcher-Pivetes-Academy.apk" class="download-btn" id="downloadLink" onclick="mostrarMensagem()">BAIXAR LAUNCHER</a>
+
+        <div class="info-box">
+            <h3>Especificações do Aplicativo</h3>
+            <p>Arquitetura: <span class="highlight">32 bits e 64 bits</span></p>
+            <p>Sistema operacional: <span class="highlight">Android 13 em diante</span></p>
+            <p>Processo de instalação: <span class="highlight">Automático</span>, sem configurações adicionais</p>
+            <p>Compatível com todos os dispositivos que atendam aos requisitos acima</p>
+        </div>
+
+        <div class="version">Versão 1.2.0 | Atualizado em 2026</div>
+    </div>
+
+    <script>
+        function mostrarMensagem() {
+            const msg = document.getElementById('downloadMsg');
+            msg.classList.add('show');
+            setTimeout(() => {
+                msg.classList.remove('show');
+            }, 4000);
+        }
+    </script>
+
+</body>
+</html>
