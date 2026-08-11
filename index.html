@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Launcher SA-MP</title>
+    <title>Launcher Pivetes Academy</title>
     <style>
         * {
             margin: 0;
@@ -19,7 +19,7 @@
         }
 
         .top-section {
-            background-color: #9932CC;
+            background-color: #000000;
             flex: 1;
             display: flex;
             flex-direction: column;
@@ -30,10 +30,18 @@
         }
 
         .top-section h1 {
-            font-size: 36px;
+            font-size: 42px;
             margin-bottom: 10px;
             font-weight: 700;
-            letter-spacing: 0.5px;
+            letter-spacing: 1px;
+        }
+
+        .top-section h1 .pivetes {
+            color: #39FF14; /* Verde neon — SEM BRILHO */
+        }
+
+        .top-section h1 .academy {
+            color: #FFFFFF;
         }
 
         .top-section p.desc {
@@ -42,6 +50,8 @@
             text-align: center;
             max-width: 420px;
             line-height: 1.5;
+            color: #CCCCCC;
+            margin-top: 15px;
         }
 
         .bottom-section {
@@ -55,9 +65,10 @@
             position: relative;
         }
 
+        /* ✅ BOTÃO — SEM VERDE, SEM BRILHO */
         .download-btn {
-            background-color: #9932CC;
-            color: #FFFFFF;
+            background-color: #000000;
+            color: #FFFFFF; /* Texto branco */
             border: none;
             padding: 18px 55px;
             font-size: 19px;
@@ -66,14 +77,15 @@
             cursor: pointer;
             transition: all 0.3s ease;
             text-decoration: none;
-            box-shadow: 0 4px 12px rgba(153, 50, 204, 0.3);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
             margin-bottom: 30px;
         }
 
         .download-btn:hover {
-            background-color: #8028AA;
+            background-color: #222222;
+            color: #FFFFFF;
             transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(153, 50, 204, 0.35);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
         }
 
         .download-message {
@@ -81,13 +93,13 @@
             top: 20px;
             left: 50%;
             transform: translateX(-50%) translateY(-100px);
-            background: linear-gradient(135deg, #22A850 0%, #2DC75C 100%);
+            background-color: #000000;
             color: #FFFFFF;
             padding: 14px 28px;
             border-radius: 10px;
             font-size: 16px;
             font-weight: 600;
-            box-shadow: 0 4px 15px rgba(34, 168, 80, 0.35);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
             opacity: 0;
             transition: all 0.4s ease;
             z-index: 999;
@@ -110,7 +122,7 @@
         }
 
         .info-box h3 {
-            color: #9932CC;
+            color: #000000;
             font-size: 16px;
             margin-bottom: 14px;
             font-weight: 600;
@@ -123,12 +135,12 @@
             margin-bottom: 8px;
         }
 
-        .info-box p p:last-child {
+        .info-box p:last-child {
             margin-bottom: 0;
         }
 
         .highlight {
-            color: #9932CC;
+            color: #000000;
             font-weight: 600;
         }
 
@@ -144,13 +156,12 @@
     <div class="download-message" id="downloadMsg">✅ Download iniciado com sucesso!</div>
 
     <div class="top-section">
-        <h1>Launcher SA-MP</h1>
+        <h1><span class="pivetes">Pivetes</span> <span class="academy">Academy</span></h1>
         <p class="desc">Acesso direto ao servidor, desempenho e estabilidade para sua jornada.</p>
     </div>
 
     <div class="bottom-section">
-        <!-- ✅ LINK JÁ COLOCADO E PRONTO -->
-        <a href="https://www.dropbox.com/scl/fi/km2xdjlemp9lmxd7483dj/PivetesAcademyLauncher.apk?rlkey=vs28fvocpwxg3j6ydvwc4x5pq&st=w5xkjzzf&dl=1" download="Launcher-SAMP.apk" class="download-btn" id="downloadLink" onclick="mostrarMensagem()">BAIXAR LAUNCHER</a>
+        <a href=" sha256:775de813f109449cfb33a84b64658fd9f8a9394357c0f2252bac500c75a01e9a " download="Launcher-Pivetes-Academy.apk" class="download-btn" id="downloadLink" onclick="mostrarMensagem()">BAIXAR LAUNCHER</a>
 
         <div class="info-box">
             <h3>Especificações do Aplicativo</h3>
@@ -174,4 +185,5 @@
     </script>
 
 </body>
-</html>
+                                        </html>
+                                        
