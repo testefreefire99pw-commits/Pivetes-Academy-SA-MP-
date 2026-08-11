@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Launcher SA-MP</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .top-section {
+            background-color: #9932CC;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 25px 20px;
+            color: #FFFFFF;
+        }
+
+        .top-section h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .top-section p.desc {
+            font-size: 17px;
+            opacity: 0.92;
+            text-align: center;
+            max-width: 420px;
+            line-height: 1.5;
+        }
+
+        .bottom-section {
+            background-color: #FFFFFF;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 25px 25px 45px;
+            position: relative;
+        }
+
+        .download-btn {
+            background-color: #9932CC;
+            color: #FFFFFF;
+            border: none;
+            padding: 18px 55px;
+            font-size: 19px;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(153, 50, 204, 0.3);
+            margin-bottom: 30px;
+        }
+
+        .download-btn:hover {
+            background-color: #8028AA;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(153, 50, 204, 0.35);
+        }
+
+        .download-message {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-100px);
+            background: linear-gradient(135deg, #22A850 0%, #2DC75C 100%);
+            color: #FFFFFF;
+            padding: 14px 28px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(34, 168, 80, 0.35);
+            opacity: 0;
+            transition: all 0.4s ease;
+            z-index: 999;
+            text-align: center;
+        }
+
+        .download-message.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        .info-box {
+            margin-top: 0;
+            background-color: #F8F8F8;
+            border-radius: 10px;
+            padding: 22px 26px;
+            max-width: 420px;
+            width: 100%;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .info-box h3 {
+            color: #9932CC;
+            font-size: 16px;
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+
+        .info-box p {
+            color: #444444;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 8px;
+        }
+
+        .info-box p p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            color: #9932CC;
+            font-weight: 600;
+        }
+
+        .version {
+            margin-top: 20px;
+            color: #888888;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="download-message" id="downloadMsg">✅ Download iniciado com sucesso!</div>
+
+    <div class="top-section">
+        <h1>Launcher SA-MP</h1>
+        <p class="desc">Acesso direto ao servidor, desempenho e estabilidade para sua jornada.</p>
+    </div>
+
+    <div class="bottom-section">
+        <!-- ✅ LINK JÁ COLOCADO E PRONTO -->
+        <a href="https://www.dropbox.com/scl/fi/km2xdjlemp9lmxd7483dj/PivetesAcademyLauncher.apk?rlkey=vs28fvocpwxg3j6ydvwc4x5pq&st=w5xkjzzf&dl=1" download="Launcher-SAMP.apk" class="download-btn" id="downloadLink" onclick="mostrarMensagem()">BAIXAR LAUNCHER</a>
+
+        <div class="info-box">
+            <h3>Especificações do Aplicativo</h3>
+            <p>Arquitetura: <span class="highlight">32 bits e 64 bits</span></p>
+            <p>Sistema operacional: <span class="highlight">Android 13 em diante</span></p>
+            <p>Processo de instalação: <span class="highlight">Automático</span>, sem configurações adicionais</p>
+            <p>Compatível com todos os dispositivos que atendam aos requisitos acima</p>
+        </div>
+
+        <div class="version">Versão 1.2.0 | Atualizado em 2026</div>
+    </div>
+
+    <script>
+        function mostrarMensagem() {
+            const msg = document.getElementById('downloadMsg');
+            msg.classList.add('show');
+            setTimeout(() => {
+                msg.classList.remove('show');
+            }, 4000);
+        }
+    </script>
+
+</body>
+</html>
